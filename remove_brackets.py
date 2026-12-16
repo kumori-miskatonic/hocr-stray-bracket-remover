@@ -5,7 +5,8 @@ print("This script removes stray angle brackets (< or >) from words in an HOCR f
 dir = input("Enter directory path:    ")
 contents = os.listdir(dir)
 
-pattern = r"(?<=<span class='ocrx_word'[^>]*>[^<>]*)[<>](?=[^<>]*</span>)"
+pattern = r"(?<=<span class='ocrx_word'[^>]*>.*?)[<>](?=.*?</span>)"
+
 replace = ""
 
 for filename in contents:
