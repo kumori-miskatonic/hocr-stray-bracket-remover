@@ -9,7 +9,7 @@ for filename in contents:
 
     if filename.endswith(".hocr"):
         with open(os.path.join(dir, filename), "a") as hocr:
-            hocr.write("    </body>\n")
+            hocr.write("\n    </body>\n")
             hocr.write("</html>\n")
 
         print(f"Processed {filename} successfully.")
